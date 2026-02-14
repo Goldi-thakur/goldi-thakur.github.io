@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Goldi Kumari | Girl in Tech</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Goldi Kumari 💖</h1>
+        <p class="typing"></p>
+
+        <a href="#contact" class="btn">Contact Me</a>
+        <a href="GOLDI RESUME.pdf" class="btn outline">Download Resume</a>
+        <button onclick="toggleMode()" class="btn outline">🌙 Toggle Mode</button>
+    </header>
+
+    <section>
+        <h2>About Me 🌸</h2>
+        <p>
+            I’m a Computer Science student passionate about building intelligent,
+            secure, and scalable software systems. I enjoy solving real-world
+            problems through technology and continuously exploring innovative
+            solutions that create meaningful impact.
+        </p>
+    </section>
+
+    <section>
+        <h2>Technical Skills 🧁</h2>
+        <ul>
+            <li>💻 Programming: Python, Java, C, JavaScript, SQL</li>
+            <li>🤖 Data & ML: Pandas, NumPy, TensorFlow, Scikit-learn</li>
+            <li>🌐 Web: HTML, CSS, Flask, Django</li>
+            <li>🛡 Security Concepts & Network Fundamentals</li>
+            <li>☁ Tools: Git, GitHub, AWS, Azure</li>
+        </ul>
+    </section>
+
+    <section>
+    <h2>Projects ✨</h2>
+
+    <div class="project">
+        <h3>💻 EduCode – Transforming Digital Programming Education</h3>
+        <p>
+            Built a secure and interactive programming platform designed for remote education.
+            Enabled live coding with instant compilation, structured submissions, and real-time
+            feedback. Integrated proctoring tools such as password-protected rooms, tab-switch
+            alerts, webcam snapshots, and randomized questions to ensure academic integrity.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>💖 Phish Petrol – URL Safety Checker</h3>
+        <p>
+            Developed a web-based security tool where users can check whether a URL is safe
+            or malicious. Integrated threat intelligence APIs and machine learning-based
+            detection logic to identify phishing patterns and harmful domains.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>🌸 Accessibility System for Disabled People</h3>
+        <p>
+            Designed a multi-feature assistive system including text-to-speech,
+            speech-to-text, sign language recognition, and GPS-based navigation.
+            Aimed at improving accessibility, independence, and quality of life
+            through technology-driven solutions.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>🧁 Car Price Predictor</h3>
+        <p>
+            Built a regression-based machine learning model to predict used car prices
+            using features such as fuel type, transmission, mileage, and manufacturing year.
+            Applied data preprocessing, feature engineering, and performance evaluation.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>🏏 IPL Winner Predictor</h3>
+        <p>
+            Created a classification-based machine learning model to predict match outcomes
+            using historical IPL data. Implemented feature selection, model evaluation metrics,
+            and data visualization to analyze performance.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>🎗 Breast Cancer Prediction Model</h3>
+        <p>
+            Developed classification models including Logistic Regression, SVM, and KNN
+            to classify tumors as benign or malignant using the Wisconsin dataset.
+            Focused on accuracy optimization and early detection insights.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>💉 Diabetes Prediction System</h3>
+        <p>
+            Built a predictive system using decision trees, logistic regression,
+            and random forest algorithms to assess diabetes risk based on patient
+            health metrics. Included model evaluation and result interpretation.
+        </p>
+    </div>
+
+</section>
+
+
+
+    <section id="contact">
+        <h2>Contact 💌</h2>
+        <p>Email: goldikthakur@gmail.com</p>
+        <p>Phone: +91 7666946015</p>
+        <p>
+    LinkedIn: 
+    <a href="https://www.linkedin.com/in/goldi-k-thakur" target="_blank">
+        linkedin.com/in/goldi-k-thakur
+    </a>
+</p>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Goldi Kumari 💕</p>
+    </footer>
+
+<script>
+/* Typing Animation */
+const text = "Girl in Tech 💻 | Software Developer | Building Smart Solutions";
+let index = 0;
+
+function typeEffect() {
+    if (index < text.length) {
+        document.querySelector(".typing").innerHTML += text.charAt(index);
+        index++;
+        setTimeout(typeEffect, 60);
+    }
+}
+window.onload = typeEffect;
+
+/* Dark Mode Toggle */
+function toggleMode() {
+    document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
